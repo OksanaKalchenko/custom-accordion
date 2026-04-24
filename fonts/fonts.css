@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Inter";
+  src: url(./Inter-VariableFont_opsz\,wght.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(./BebasNeue-Regular.ttf) format("truetype");
+  font-display: swap;
+  font-style: normal;
+}
